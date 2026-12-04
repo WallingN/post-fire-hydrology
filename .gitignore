@@ -1,0 +1,36 @@
+# --- Data & Generated Outputs ---
+data/*.parquet
+data/*.png
+data/*.html
+!data/.gitkeep
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+cache/
+.pytest_cache/
+
+# --- Rust ---
+# Note: Keep Cargo.lock committed for reproducible binary builds!
+fire_sim_rust/target/
+
+# --- Julia ---
+# Note: Keep Project.toml and Manifest.toml committed!
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+# --- Quarto & Reports ---
+*_files/
+.quarto/
+
+# --- OS & Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
